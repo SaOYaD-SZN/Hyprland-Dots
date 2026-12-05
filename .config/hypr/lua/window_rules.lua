@@ -73,7 +73,11 @@ for line in file:lines() do
   if directive and payload then
     local fields = split_csv(payload)
     local actions = parse_action(fields[1] or "")
-    local match = parse_match({ table.unpack(fields, 2) })
+    local matchTokens = {}
+    for index = 2, #fields do
+      matchTokens[#matchTokens + 1] = fields[index]
+    end
+    local match = parse_match(matchTokens)
 
     if actions and next(match) then
       local rule = {
