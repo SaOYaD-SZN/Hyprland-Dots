@@ -112,7 +112,6 @@ end
 local function key_variants(key, mods)
   key = trim(key):gsub("^xf86", "XF86")
   local key_aliases = {
-    XF86AudioPlayPause = "XF86AudioPlay",
     XF86audiolowervolume = "XF86AudioLowerVolume",
     XF86audiomute = "XF86AudioMute",
     XF86audioraisevolume = "XF86AudioRaiseVolume",
