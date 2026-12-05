@@ -150,7 +150,7 @@ apply({
 
 apply({
   render = {
-    direct_scanout = false,
+    direct_scanout = 0,
   },
 })
 
